@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="b.css">
+    <title>UserLogin</title>
+</head>
+<body class="u">
+    <div class="u1">
+        <input type="text" placeholder="UserName" class="u2" id="l1">
+        <br/>
+        <input type="password" placeholder="Enter Your Password" class="u2" id="l2">
+        <br>
+        <button onclick="handlesubmite()">Login</button>
+    </div>
+    <script>
+        function handlesubmite(){
+            let loginname=document.getElementById("l1").value
+            let loginpassword=document.getElementById("l2").value
+            let username=localStorage.getItem("username")
+            let password=localStorage.getItem("pass")
+            if(loginname===''||loginpassword===''){
+               alert("enter the detail")
+            }else if(loginname===username && loginpassword===password){
+               alert("login success")
+            }
+            else{
+               alter("invalid username or password")
+            }
+            
+        }
+    </script>
+</body>
+</html>

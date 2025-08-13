@@ -1,0 +1,125 @@
+.col-7{
+     background: #4284F3;
+     color:#FFFFFF;
+     text-align: center;
+}
+.g1{
+     width: 372px;
+     height: 50px;
+     margin-top: 150px;
+     margin-left: 110px;
+     font-family:sans-serif;
+     font-weight: 600;
+     font-size: 56px; 
+}
+.g2{
+     margin-right:270px;
+     margin-top: 65px;
+}
+.g3{
+     margin-top: 110px;
+     margin-right: 220px;
+}
+.g4{
+     width: 415px;
+     height: 50px;
+     margin-top: 110px;
+     margin-left: 115px;
+     margin-bottom: 130px;
+     font-family:sans-serif;
+     font-size: 38px;
+     font-weight: 400;
+}
+.r1{
+    margin-top: 161px;
+    margin-left: 75px;
+    font-family:sans-serif;
+    font-weight: 400;
+    font-size: 41px;
+}
+.r2{
+    color:#A6A6A6;
+    margin-top: -11px;
+    margin-left: 75px;
+    font-family:'poppins'sans-serif;
+    font-weight: 400;
+    font-size: 19px;
+}
+.r3{
+    height: 95px;
+    margin-top: 70px;
+    margin-left: 75px;
+    padding-left: 2px;
+    
+}
+.r4{
+    color:black;
+    border: 1px solid;
+    border-radius:6px;
+    border-color: #D5D5D5;
+    padding-right: 180px;
+    padding-left: 10px;
+    padding-bottom: 35px;
+    background-image: url(./Rectangle\ 4.jpg);
+    background-repeat: no-repeat;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight:400;
+    font-size: 16px;
+}
+.r5{
+    border: 1px solid;
+    border-radius: 6px;
+    border-color: #D5D5D5;
+    color:black;
+    padding-right: 180px;
+    padding-left: 10px;
+    padding-bottom: 35px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight:400;
+    font-size: 16px;  
+}
+.r6{
+    margin-left: 80px;
+    margin-top: 60px;
+}
+.r7{
+    margin-left: 1px; 
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 400;
+    size: 15px;
+}
+.r44{
+     color: #FFFFFF;
+     background-color: #4284F3;
+     padding-left: 70px;
+     padding-right: 70px;
+     padding-bottom: 10px;
+     padding-top: 10px;
+     border-radius: 5px;
+     border: 1px solid;
+     margin-left: 75px;
+     margin-top: 110px;
+     font-weight: 600;
+     font-family: sans-serif;
+     font-size: 18px;
+}
+.r55{
+     color:black;
+     padding-left: 70px;
+     padding-right: 70px;
+     padding-bottom: 10px;
+     padding-top: 10px;
+     border-radius: 5px;
+     border: 2px solid;
+     margin-left: 75px;
+     margin-top: 110px;
+     font-weight: 600;
+     font-size: 18px;
+     font-family: sans-serif;
+}
+.a{
+     text-decoration: none;
+     padding-left: 165px;
+     margin-top: 100px;
+}
+

@@ -1,0 +1,125 @@
+@media only screen and (max-width: 600px){
+    .y1{
+        width: 62px;
+        height: 62px;
+        margin-top: 65px;
+        margin-left: 150px;
+    }
+    .y2{
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        color: #00479A;
+        margin-top: 30px;
+        margin-left: 140px;
+        height: 60px;
+    }
+    .y3{
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        color: #989898;
+        margin-left:125px ;
+        letter-spacing: 0.2px;
+        line-height: 100%;
+    }
+    .y4{
+        border: 1px solid;
+        border-radius: 4px;
+        border-color: #BABABA;
+        padding-right: 106px;
+        padding-left: 40px;
+        padding-bottom: 15px;
+        padding-top: 15px;
+        margin-left: 33px;
+        margin-top: 15px;
+        background-image: url(./carbon_email.png);
+        background-repeat:no-repeat;
+        background-position: 10px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+    .y5{
+        margin-top: 46px;
+        padding-right: 135px;
+        padding-left: 135px;
+        padding-bottom: 13px;
+        padding-top: 13px;
+        margin-left: 30px;
+        background-color: #4284f3;
+        color: #FFFFFF;
+        font-size: 16px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight: 700;
+        border-radius: 4px;
+        border-color: #4284f3;
+    }
+     .y6{
+        font-size: 14px;
+        font-weight: 400;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        margin-top: 15px;
+        margin-left: 85px;
+        color: #646464;
+        line-height: 20px;
+        letter-spacing: 0.2px;
+   }
+    .y7{
+        font-size: 14px;
+        font-weight: 700;
+        text-align: center;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-style: solid;
+        color: #4284f3;
+        line-height: 20px;
+        letter-spacing: 0.2px;
+        
+    }
+    .y8{
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: 0.2px;
+        color: #4f4f4f;
+        margin-left: 180px;
+        margin-top: 35px;
+    }
+    .y9{
+        margin-top: 25px;
+        margin-left: 35px;
+        border-radius: 4px;
+        padding-right: 90px;
+        padding-left: 85px;
+        padding-bottom: 15px;
+        padding-top: 15px;
+        background-image: url(./Vector.png);
+        background-repeat: no-repeat;
+        border-color: #4285f4;
+        background-color: white;
+        color: #4285f4;
+        background-position: 50px;
+        font-weight: 700;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: 0.8px;
+    }
+    .y10{
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: 0.2px;
+        color: #4f4f4f;
+        margin-left: 180px;
+        margin-top: 20px;
+    }
+    .y11{
+        margin-top: 15px;
+        margin-left: 35px;
+    }
+    .y12{
+        margin-top: 15px;
+        margin-left: 33px;
+    }
+}

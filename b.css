@@ -1,0 +1,10 @@
+.u{
+    background-color: rgba(2, 2, 86, 0.619);
+}
+.u1{
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    border: 2px soild black;
+    border-radius: 10px;
+}

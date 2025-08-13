@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="fuse.css">
+    <title>Document</title>
+</head>
+<body class="total">
+    <div class="spark">
+    <h1>Sign UP</h1>
+    <input type="text" placeholder="Enter your FirstName" class="input-box" id="input1"/>
+    <br/>
+    <input type="text" placeholder="Enter your LastName" class="input-box" id="input2"/>
+    <br/>
+    <input type="text" placeholder="Enter your UserName" class="input-box" id="input3"/>
+    <br/>
+    <input type="text" placeholder="Enter your password" class="input-box" id="input4"/>
+    <br/>
+    <input type="text" placeholder="Enter your PhoneNumber" class="input-box" id="input5"/>
+    <br/>
+
+    <button onclick=" sumbitting()" class="sha">Sign Up</button>
+    </div>
+ 
+    <script>
+        function sumbitting(){
+        let fname=document.getElementById("input1").value.trim();
+        let lname=document.getElementById("input2").value.trim();
+        let username=document.getElementById("input3").value.trim();
+        let password=document.getElementById("input4").value.trim();
+        let Phnnumber=document.getElementById("input5").value.trim();
+
+        const nameRegex = /^[A-Za-z\s]{2,50}$/;
+        const usernameRegex = /^[a-zA-Z0-9._]{3,20}$/;
+        const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
+        const phoneRegex = /^\+?[0-9]{10,15}$/;
+
+        if (!fname||!lname||!username||!password|| !Phnnumber){
+           alert("pls fill this fields");
+           return;
+        }
+        if(!nameRegex.text(fname)){
+            alert("frt name must contain only letters and be at least 2 characters.");
+            return;
+        }
+         if(!nameRegex.text(lname)){
+            alert("last name must contain only letters and be at least 2 characters.");
+            return;
+        }
+         if(!usernameRegex.text(username)){
+            alert("username must contain only letters and be at least 2 characters.");
+            return;
+        }
+         if(!passwordRegex.text(password)){
+            alert(" At least 8 characters");
+            return;
+        }
+         if(!phoneRegex.text(Phnnumber)){
+            alert("phone number should contain 10 digit");
+            return;
+        }
+           alert("SignUp success")
+           localStorage.setItem("username",username)
+           localStorage.setItem("pass",password)
+
+           window.location.href="k.html"    
+                    
+        }
+
+        
+
+
+    </script>
+</body>
+</html>
